@@ -1,1 +1,1 @@
-[http://www.homeautomationforgeeks.com/rf24software.shtml](url)
+[homeautomationforgeeks](http://www.homeautomationforgeeks.com/rf24software.shtml)
